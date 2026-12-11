@@ -58,7 +58,7 @@ def clay_list_tables(profile: str = "myorg", workspace_id: str = "0", workbook_i
     Args:
         profile: Profile name (default: "myorg")
         workspace_id: Numeric workspace ID (uses profiles.json value if omitted)
-        workbook_id: Workbook ID to drill into (e.g. "wb_0t8xif3RpNiPNs6mn8Y")
+        workbook_id: Workbook ID to drill into (e.g. "wb_xxxxxxxx")
     """
     return _impl().clay_list_tables(profile, workspace_id, workbook_id)
 
